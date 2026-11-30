@@ -2,7 +2,6 @@
 
 - seed: 42; outer CV: 5; inner CV: 3; основная метрика: binary F1 класса 1.
 - train SHA-256: `61111c6dc31eaffa34d1e1fa62e2395325c9bc3b38bba1941a5f1ed9b3fa60df`; split SHA-256: `db62c4d82a63a2d0cddf8ecbcd04eb40fa0b432f7a8873924e26b0cf1b6f1e59`.
-- конфигурации, веса блоков, версии библиотек: [config.json](config.json).
 - разбиения: [outer_split.csv](outer_split.csv), [inner_split.csv](inner_split.csv).
 - проверки: [outer_checks.csv](outer_checks.csv), [inner_checks.csv](inner_checks.csv). все пересечения, которые проверялись, равны нулю.
 - предобработка из ДЗ1; группировка по text_norm и text_clean.lower(); словарь, IDF и scaler обучались только на соответствующем train; порог по inner OOF. test.csv и leaderboard не использовались.
